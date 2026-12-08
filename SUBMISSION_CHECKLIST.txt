@@ -1,0 +1,7 @@
+MODULE 04 SUBMISSION CHECKLIST
+[ ] Upload the complete project folder to a public GitHub repository.
+[ ] Upload notebooks/Weather_Data_Analysis.ipynb to Google Colab and run all cells.
+[ ] Save/share the Google Colab notebook link.
+[ ] Publish the LinkedIn project post.
+[ ] Submit GitHub repository link, Google Colab link, and LinkedIn post link on the internship portal.
+Deadline shown in the portal: 13/12/2026.
